@@ -64,9 +64,10 @@ You can view my portfolio and blog here:
 ## 🛠️ Tools
 
 - 🍳 [**chef-ai**](https://github.com/darellanodev/chef-ai): A simple application to experiment with AI
-- 📺 [**media-magnet**](https://github.com/darellanodev/media-magnet): A visual builder for yt-dlp download commands and other tools.
+- 📺 [**media-magnet**](https://github.com/darellanodev/media-magnet): A visual builder for yt-dlp download commands and other tools
 - 🔄 [**git-content-sync**](https://github.com/darellanodev/git-content-sync): CLI tool to sync commits between repositories
 - ⚔️ [**dcss-help**](https://github.com/darellanodev/dcss-help): English-to-Spanish help texts and reference guides for DCSS
+- 🎛️ [**zap-my-app**](https://github.com/darellanodev/zap-my-app): Launch your favorite apps effortlessly using either your mouse or keyboard
 
 ## 🌐 Webdesign
 

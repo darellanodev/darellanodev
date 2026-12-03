@@ -38,6 +38,7 @@ You can view my portfolio and blog here:
 - 🎱 [**cave-drop**](https://github.com/darellanodev/cave-drop): Guide the balls through the caves.
 - 🐱 [**memory-kids-cat**](https://github.com/darellanodev/memory-kids-cat): Train your memory with the cat.
 - 🛰️ [**space-lab**](https://github.com/darellanodev/space-lab): Turn on space station computers and avoid dangers.
+- 🧱 [**640k-enough**](https://github.com/darellanodev/640k-enough): You have 640 KB of conventional memory. Break every single bit of it.
 
 ## 📚 Learning
 
